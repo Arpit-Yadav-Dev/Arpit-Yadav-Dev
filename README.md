@@ -1,29 +1,18 @@
-# Hi there! 👋 I'm Arpit,
-Welcome to my GitHub playground! 🚀
-    
-I'm a passionate developer who enjoys turning ideas into reality with code. Whether it's crafting web applications, or diving into the world of AI, I'm always up for a coding adventure.
+# Arpit Yadav
 
-## 🛠️ Technologies & Tools 
+**Full Stack Engineer — OTT, Smart TV & Video Streaming** · Delhi NCR, India
 
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![SQL](https://img.shields.io/badge/SQL-%230077B5.svg?style=for-the-badge&logo=database&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React Hooks](https://img.shields.io/badge/React_Hooks-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-%23000000.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Material-UI](https://img.shields.io/badge/Material--UI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white)
-![Chakra UI](https://img.shields.io/badge/Chakra_UI-%231A202C.svg?style=for-the-badge&logo=chakra-ui&logoColor=%2367B367)
-![PrimeReact](https://img.shields.io/badge/PrimeReact-%23000000.svg?style=for-the-badge&logo=primefaces&logoColor=%2367B367)
-![API](https://img.shields.io/badge/API-%23000000.svg?style=for-the-badge)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-%23764ABC.svg?style=for-the-badge&logo=redux&logoColor=white)
+I build streaming products end to end, from Node.js / PostgreSQL backends to React frontends and TV players:
 
+- **Multi-tenant OTT streaming SaaS** — white-label streaming services from one deployment, with tenant isolation, RBAC, creator analytics and Stripe Connect payouts.
+- **VAST 4.0 video ad server**, built from scratch — ad pods, competitor separation and frequency caps; works with Google IMA and Roku RAF.
+- **Smart TV and desktop apps** for Samsung Tizen and LG webOS, extended to Windows and macOS with Electron, with production DRM (Widevine + Shaka Player, castLabs).
 
-## 📊 GitHub Stats
+**Portfolio:** [arpit-yadav-dev.github.io](https://arpit-yadav-dev.github.io/) · **Resume (PDF):** [Arpit-Yadav-Resume.pdf](https://arpit-yadav-dev.github.io/Arpit-Yadav-Resume.pdf) · **LinkedIn:** [arpityadav-74574826a](https://www.linkedin.com/in/arpityadav-74574826a)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arpit-Yadav-Dev&show_icons=true&theme=radical)
+### Tech
 
-## 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arpit-yadav-74574826a/)
-[![Website](https://img.shields.io/badge/Portfolio-%231a1a1a.svg?style=for-the-badge&logo=web)](https://yourportfolio.com)
-
+- **Backend:** Node.js, Express, PostgreSQL, Prisma, Redis, Bull, MongoDB
+- **Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS, MUI
+- **Video & TV:** Shaka Player, HLS.js, Widevine, castLabs, VAST 4.0, Google IMA, Tizen, webOS, Electron
+- **Platform:** Docker, Nginx, PM2, Stripe Connect, JWT, RBAC
