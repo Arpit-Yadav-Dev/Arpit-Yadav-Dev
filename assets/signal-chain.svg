@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Signal chain: TV app, Shaka Player and Widevine, BunnyCDN, Node.js and Express, Redis, PostgreSQL">
+  <defs>
+    <radialGradient id="pulse"><stop offset="0" stop-color="#FFD089"/><stop offset=".45" stop-color="#FFA51F"/><stop offset="1" stop-color="#FFA51F" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .bg { fill: #0A0A0B; }
+    .cap { font: 700 12px 'Helvetica Neue', Arial, sans-serif; letter-spacing: 3px; fill: #FFA51F; }
+    .hint { font: 500 13px 'Helvetica Neue', Arial, sans-serif; fill: #8f8a82; }
+    .lbl { font: 500 11px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #8f8a82; letter-spacing: .5px; }
+    .node { font: 800 19px 'Arial Narrow', 'Helvetica Neue', Impact, sans-serif; fill: #F4F1EA; }
+    .tag { font: 500 11.5px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #b9b3a8; }
+    .line { stroke: #3a3330; stroke-width: 2; }
+    .lit { stroke: #FFA51F; stroke-width: 2; stroke-dasharray: 6 14; animation: run 1.2s linear infinite; opacity: .7; }
+    @keyframes run { to { stroke-dashoffset: -40 } }
+    .dot { fill: #0A0A0B; stroke: #FFA51F; stroke-width: 2; }
+    .ping { fill: #FFA51F; opacity: 0; transform-box: fill-box; transform-origin: center; animation: ping 6s ease-out infinite; }
+    @keyframes ping { 0% { opacity: .9; transform: scale(.4) } 12% { opacity: 0; transform: scale(2.6) } 100% { opacity: 0 } }
+    .p1 { animation-delay: 0s } .p2 { animation-delay: 1s } .p3 { animation-delay: 2s } .p4 { animation-delay: 3s } .p5 { animation-delay: 4s } .p6 { animation-delay: 5s }
+    .pulse { animation: travel 6s linear infinite; }
+    @keyframes travel { from { transform: translateX(0) } to { transform: translateX(1000px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .pulse { display: none; } }
+  </style>
+
+  <rect class="bg" width="1200" height="230" rx="14"/>
+  <text class="cap" x="40" y="44">THE SIGNAL CHAIN</text>
+  <text class="hint" x="1160" y="44" text-anchor="end">the path a stream takes — screen to database</text>
+
+  <line class="line" x1="100" y1="96" x2="1100" y2="96"/>
+  <line class="lit" x1="100" y1="96" x2="1100" y2="96"/>
+  <g class="pulse"><circle cx="100" cy="96" r="14" fill="url(#pulse)"/></g>
+
+  <g font-family="sans-serif">
+    <!-- 6 nodes, 200px apart -->
+    <g transform="translate(100 0)">
+      <circle class="ping p1" cx="0" cy="96" r="7"/><circle class="dot" cx="0" cy="96" r="7"/>
+      <text class="lbl" x="0" y="134" text-anchor="middle">SCREENS</text>
+      <text class="node" x="0" y="160" text-anchor="middle">TV APP</text>
+      <text class="tag" x="0" y="184" text-anchor="middle">Tizen · webOS · Electron</text>
+      <text class="tag" x="0" y="202" text-anchor="middle">React · Next.js</text>
+    </g>
+    <g transform="translate(300 0)">
+      <circle class="ping p2" cx="0" cy="96" r="7"/><circle class="dot" cx="0" cy="96" r="7"/>
+      <text class="lbl" x="0" y="134" text-anchor="middle">PLAYBACK · DRM · ADS</text>
+      <text class="node" x="0" y="160" text-anchor="middle">SHAKA / WIDEVINE</text>
+      <text class="tag" x="0" y="184" text-anchor="middle">HLS.js · castLabs</text>
+      <text class="tag" x="0" y="202" text-anchor="middle">VAST 4.0 · Google IMA</text>
+    </g>
+    <g transform="translate(500 0)">
+      <circle class="ping p3" cx="0" cy="96" r="7"/><circle class="dot" cx="0" cy="96" r="7"/>
+      <text class="lbl" x="0" y="134" text-anchor="middle">DELIVERY</text>
+      <text class="node" x="0" y="160" text-anchor="middle">BUNNYCDN</text>
+      <text class="tag" x="0" y="184" text-anchor="middle">storage · stream · FFmpeg</text>
+    </g>
+    <g transform="translate(700 0)">
+      <circle class="ping p4" cx="0" cy="96" r="7"/><circle class="dot" cx="0" cy="96" r="7"/>
+      <text class="lbl" x="0" y="134" text-anchor="middle">API · AUTH · PAYMENTS</text>
+      <text class="node" x="0" y="160" text-anchor="middle">NODE.JS / EXPRESS</text>
+      <text class="tag" x="0" y="184" text-anchor="middle">JWT · RBAC · Stripe Connect</text>
+    </g>
+    <g transform="translate(900 0)">
+      <circle class="ping p5" cx="0" cy="96" r="7"/><circle class="dot" cx="0" cy="96" r="7"/>
+      <text class="lbl" x="0" y="134" text-anchor="middle">CACHE · INFRA</text>
+      <text class="node" x="0" y="160" text-anchor="middle">REDIS</text>
+      <text class="tag" x="0" y="184" text-anchor="middle">Docker · Nginx · PM2</text>
+    </g>
+    <g transform="translate(1100 0)">
+      <circle class="ping p6" cx="0" cy="96" r="7"/><circle class="dot" cx="0" cy="96" r="7"/>
+      <text class="lbl" x="0" y="134" text-anchor="middle">DATA</text>
+      <text class="node" x="0" y="160" text-anchor="middle">POSTGRESQL</text>
+      <text class="tag" x="0" y="184" text-anchor="middle">Prisma · MySQL</text>
+      <text class="tag" x="0" y="202" text-anchor="middle">MongoDB</text>
+    </g>
+  </g>
+</svg>
